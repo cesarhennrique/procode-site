@@ -1,0 +1,468 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background: #0a0f14;   /* fundo escuro */
+  color: #e5e7eb;        /* texto claro  */
+  line-height: 1.6;
+}
+
+a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* Conteiner padrão para centralizar o conteúdo */
+.conteiner {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Utilidades */
+.texto-suave { color: #94a3b8;
+ }
+.texto-verde { color: rgb(60, 245, 112); }
+.espacamento-superior { margin-top: 10px; }
+.alinhamento-direita { text-align: right; }
+
+/* =================================================================== */
+/* CABEÇALHO                                                            */
+/* =================================================================== */
+
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #0a0f14;
+  border-bottom: 1px solid #111827;
+}
+
+.barra-superior {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  gap: 12px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  font-size: 30px;
+}
+
+.marca-texto2 {
+  color: #3cf570;
+  font-weight: 900;
+  font-size: 30px;
+
+}
+
+
+.navegacao {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.navegacao a {
+  color: #cbd5e1;
+  padding: 8px 15px;
+  border-radius: 8px;
+  
+}
+
+.navegacao a:hover {
+  background: #101723;
+  transition: 0.3s;
+}
+
+.acoes-topo {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* =================================================================== */
+/* BOTÕES                                                               */
+/* =================================================================== */
+
+.botao {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  border: 0;
+  cursor: pointer;
+}
+
+.botao:hover {
+  color: #3cf570;
+  text-decoration: none;
+  box-shadow: 0 0 8px #7cffa10c;
+  transition: 0.3s;
+
+}
+
+
+
+.botao-verde {
+  background: #7cffa1;
+  color: #06140a;
+}
+
+.botao-verde:hover {
+  background: #3cf570;
+  color: #06140a;
+  box-shadow: 0 0 12px #3cf570aa;
+}
+
+.botao-contorno {
+  background: transparent;
+  color: #e5e7eb;
+  border: 2px solid #253247;
+}
+
+/* =================================================================== */
+/* SEÇÕES COMUNS                                                        */
+/* =================================================================== */
+
+.secao {
+  padding: 40px 0;
+}
+
+.titulo-secao {
+  font-size: 32px;
+  margin-bottom: 6px;
+  margin-top: 50px;
+}
+
+.subtitulo-secao {
+  color: #8aa0b8;
+  margin-bottom: 18px;
+  margin: 10px 0 32px;
+ 
+}
+
+/* =================================================================== */
+/* HERO                                                                 */
+/* =================================================================== */
+
+.secao-hero {
+  background: radial-gradient(600px 250px at 10% 10%, rgba(124,255,161,.15), transparent 60%), #0a0f14;
+  padding: 46px 0 36px;
+}
+
+.titulo-principal {
+  font-size: 54px;
+  margin-bottom: 20px;
+  line-height: 90px;
+}
+
+.texto-destaque {
+  color: #b6c2d5;
+  margin-bottom: 29px;
+  max-width: 60ch;
+  font-size: 18px;
+  letter-spacing: 1px;
+  line-height: 1.6rem;
+
+}
+
+.acoes-hero {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  margin-bottom: 40px;
+}
+
+.faixa-promocional {
+  background: #0f1a12;
+  border: 1px solid #1e2a21;
+  color: #7cffa1;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 42px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* =================================================================== */
+/* GRADE / COLUNAS                                                      */
+/* =================================================================== */
+
+.grade {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.colunas-3 > * {
+  flex: 1 1 calc(33.33% - 16px);
+}
+
+.colunas-2 > * {
+  flex: 1 1 calc(50% - 16px);
+}
+
+/* =================================================================== */
+/* CARTÕES                                                              */
+/* =================================================================== */
+
+.cartao {
+  background: #0f1620;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.topo-cartao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: #0c1f14;
+  color: #7cffa1;
+  border: 1px solid #214b31;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.titulo-cartao {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.link-acao {
+  color: #7cffa1;
+  font-weight: 700;
+}
+
+.link-acao:hover {
+  text-decoration: underline;
+}
+
+/* =================================================================== */
+/* PILULAS / HABILIDADES                                                */
+/* =================================================================== */
+
+.lista-pilulas {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pilula {
+  background: #0f1620;
+  border: 1px solid #1e293b;
+  color: #cbd5e1;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+/* =================================================================== */
+/* ESTATÍSTICAS                                                         */
+/* =================================================================== */
+
+.estatisticas {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.bloco-estatistica {
+  flex: 1 1 calc(33.33% - 16px);
+  background: #0f1620;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.bloco-estatistica:hover {
+    transform: translateY(6px);
+    transition: 0.6s;
+}
+
+.numero-grande {
+  font-size: 26px;
+  font-weight: 800;
+  color: #7cffa1;
+}
+
+.icone { font-size: 28px; }
+
+/* =================================================================== */
+/* FORMULÁRIO                                                           */
+/* =================================================================== */
+
+.formulario-contato label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #273244;
+  border-radius: 8px;
+  background: #0b111a;
+  color: #e5e7eb;
+  font: inherit;
+}
+
+.bloco-formulario { margin-top: 10px; }
+
+/* =================================================================== */
+/* RODAPÉ                                                               */
+/* =================================================================== */
+
+footer {
+  border-top: 1px solid #111827;
+  padding: 26px 0;
+  color: #8aa0b8;
+  font-size: 14px;
+}
+
+.rodape-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.links-rodape a { color: #cbd5e1; }
+
+/* =================================================================== */
+/* RESPONSIVO                                                           */
+/* =================================================================== */
+
+
+
+  .titulo-principal { font-size: 64px; }
+
+  /* =================================================================== */
+/* SEÇÃO: PARA QUEM É                                                  */
+/* =================================================================== */
+
+.secao-para-quem { padding-top: 20px; }
+
+.cartao-para-quem {
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  background: #0c1117;
+  padding: 26px;
+  margin-top: 40px;
+}
+
+.faixa-selo-centro { display: flex; justify-content: center; }
+.selo-centro {
+  display: inline-block;
+  font-size: 16px;
+  letter-spacing: .3px;
+  color: #cbd5e1;
+  background: #0f1620;
+  border: 1px solid #1e293b;
+  border-radius: 999px;
+  padding: 6px 10px;
+  color: #3cf570;
+}
+
+.titulo-centro {
+  text-align: center;
+  font-size: 30px;
+  margin: 16px 0 20px;
+  margin-bottom: 60px;
+}
+
+.grade-para-quem {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-left: 60px;
+  
+}
+
+.lista-motivos { flex: 1 1 52%; }
+.bloco-imagem  { flex: 1 1 48%; }
+
+.titulo-motivo { font-size: 18px; margin-bottom: 6px; }
+.linha-divisoria {
+  border: 0;
+  height: 1px;
+  background: #1f2a39;
+  margin: 16px 0;
+}
+
+.imagem-publico {
+  margin-left: 90px;
+  width: auto;
+  height: 450px;
+  border-radius:4px;
+  border: 2px solid #3cf570;
+  box-shadow: inset 0 0 0 3px #141c27; /* moldura interna semelhante ao print */
+}
+
+/* divisória grande da seção */
+.linha-grande {
+  border: 0;
+  height: 1px;
+  background: #1f2a39;
+  margin: 26px 0;
+}
+
+/* objetivos em linha */
+.objetivos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.objetivo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.icone-objetivo { font-size: 22px; }
+.texto-objetivo { color: #cbd5e1; }
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .grade-para-quem { flex-direction: column; }
+}
+
+@media (max-width: 760px) {
+  .titulo-centro { font-size: 26px; }
+  .objetivos { grid-template-columns: 1fr 1fr; }
+}
